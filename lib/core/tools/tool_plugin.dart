@@ -5,7 +5,8 @@ abstract class ToolPlugin {
   String get id;
   String get name;
   IconData get icon;
-  ToolCategory get toolCategory;
+  ToolCategory get category;
+  Gradient get color;
 
   Widget build(BuildContext context);
 }
