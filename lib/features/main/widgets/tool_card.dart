@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:useless_tools/core/tools/tool_plugin.dart';
 
 class ToolCard extends StatelessWidget {
@@ -9,7 +10,7 @@ class ToolCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        print(plugin.id);
+        context.push('/${plugin.id}');
       },
       child: Container(
         decoration: BoxDecoration(
